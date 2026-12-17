@@ -1,3 +1,37 @@
+# SEO Update: Round 3 (December 17, 2026)
+
+## What changed
+
+**Content**
+- Added four guides: IBM i 7.4 end of support, HIPAA Security Rule, GRC audit checklist, and 2027 compliance deadlines. Dates were checked against IBM, the Federal Register, eCFR and the California Privacy Protection Agency. The CMMC, Illinois and SEC small-firm dates come from law and compliance firms.
+- Expanded the GRC, Security, IBM i, Cloud and Data Privacy pages to about 485–650 words each. Smaller additions on GRC Consulting, IBM Power and Healthcare.
+- Corrected the 2023 regulations post: restored the missing image, fixed a wrong percentage and a misspelled email address, and linked to the new guide.
+
+**Technical**
+- Canonicals, sitemap, robots.txt, llms.txt and schema now use `https://datahubusa.com`, the address the site is served on. Keep it as the primary domain in Netlify.
+- Email links are no longer replaced by Cloudflare with a broken address.
+- CSS and JS links carry a version number, so returning visitors get the new files. Change it when those files change.
+
+**On-page, schema and speed**
+- The homepage headline now names the services and Chicago. The old slogan stays above it.
+- Heading levels no longer skip, and every page is linked from another page's content.
+- Removed the YouTube link, which returned 404, from the footer, contact page and schema.
+- Replaced 21 animated GIFs (15.0 MB) with short silent videos (2.8 MB with previews), and 19 large images with WebP.
+- Long articles no longer load as a blank page.
+
+## Before merging
+
+- Push the code that is live but not on `main`, then merge this on top of it.
+- Have the owner review the new guides and service page copy.
+
+## Still needed
+
+- `GA_TRACKING_ID` in Netlify, and the sitemap resubmitted in Search Console.
+- Team bios, client stories and certifications.
+- Google Business, IBM and Red Hat partner, and review profiles.
+
+---
+
 # SEO & Lead Generation Report
 
 ## Round 2: canonical address, page speed and content
