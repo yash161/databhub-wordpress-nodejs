@@ -59,6 +59,13 @@ document.addEventListener('DOMContentLoaded', function() {
 
   // --- Scroll Animations (IntersectionObserver) ---
   const animatedElements = document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right');
+  const vh = window.innerHeight || document.documentElement.clientHeight;
+  animatedElements.forEach(function(el) {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < vh + 40) {
+      el.classList.add('visible');
+    }
+  });
   if (animatedElements.length > 0 && 'IntersectionObserver' in window) {
     const observer = new IntersectionObserver(function(entries) {
       entries.forEach(function(entry) {
@@ -67,11 +74,13 @@ document.addEventListener('DOMContentLoaded', function() {
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0.01, rootMargin: '0px 0px -20px 0px' });
 
     animatedElements.forEach(function(el) {
-      observer.observe(el);
+      if (!el.classList.contains('visible')) observer.observe(el);
     });
+  } else {
+    animatedElements.forEach(function(el) { el.classList.add('visible'); });
   }
 
   // --- Lead tracking: send GA4 events for calls, emails and CTA clicks (only when GA is configured) ---
@@ -185,9 +194,9 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
 
-  // --- Logo Carousel: duplicate items for infinite scroll ---
+  // --- Logo Carousel: duplicate items only if not already duplicated in markup ---
   const carouselTrack = document.querySelector('.logo-carousel-track');
-  if (carouselTrack) {
+  if (carouselTrack && !carouselTrack.querySelector('[aria-hidden="true"]')) {
     const items = carouselTrack.innerHTML;
     carouselTrack.innerHTML = items + items;
   }

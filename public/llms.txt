@@ -1,46 +1,55 @@
 # DataHub
 
-> DataHub is a Chicago-based systems integration firm with an office in London. It provides governance, risk and compliance (GRC), data security, analytics, cloud adoption, DevOps, AI/ML and application development services.
+> DataHub (DataHub USA) is a Chicago-based systems integration firm with an office in London. It delivers governance, risk and compliance (GRC), data security, Zero Trust, analytics, cloud adoption, DevOps, AI/ML problem solving, IBM Power / IBM i modernization, and custom application development solutions.
 
-Contact: (800) 967-8028, info1@datahubusa.com, https://www.datahubusa.com/contact-2
+Contact: (800) 967-8028, info1@datahubusa.com, https://datahubusa.com/contact-2
+Chicago Office: 119 W. Hubbard St, Suite 4E, Chicago, IL 60654
+London Office: 27 Old Gloucester Street, London, WC1N 3AX
 
 ## Solutions
 
-- [Governance, Risk & Compliance](https://www.datahubusa.com/riskgrc)
-- [Data Security & Zero Trust](https://www.datahubusa.com/security)
-- [Analytics](https://www.datahubusa.com/analytics)
-- [Cloud Adoption](https://www.datahubusa.com/cloud-adoption)
-- [DevOps](https://www.datahubusa.com/data-management)
-- [AI/ML Problem Solving](https://www.datahubusa.com/problem-solving)
-- [Application Development](https://www.datahubusa.com/application-development)
-- [IBM i (AS/400)](https://www.datahubusa.com/ibm-i-as400)
-- [IBM Power](https://www.datahubusa.com/ibm-power)
-- [Hybrid Cloud with Red Hat](https://www.datahubusa.com/hybrid-cloud-with-red-hat)
+- [Governance, Risk & Compliance](https://datahubusa.com/riskgrc): Enterprise GRC advisory, risk frameworks, and IBM OpenPages implementation.
+- [Data Security & Zero Trust](https://datahubusa.com/security): Threat management, cloud security, Zero Trust architecture, IAM, and data privacy.
+- [Analytics](https://datahubusa.com/analytics): Predictive and prescriptive analytics, data mining, data modeling, and enterprise BI reporting.
+- [Cloud Adoption](https://datahubusa.com/cloud-adoption): Hybrid and multi-cloud planning, workload migration, and optimization across IBM, AWS, Google Cloud, and Red Hat.
+- [DevOps](https://datahubusa.com/data-management): CI/CD automation, Infrastructure as Code (Terraform, Ansible), observability, and cloud-native orchestration.
+- [AI/ML Problem Solving](https://datahubusa.com/problem-solving): Applied AI/ML modeling, architecture design, and enterprise problem solving.
+- [Application Development](https://datahubusa.com/application-development): Custom cloud-native apps, legacy modernization, system integration, and API strategy.
+- [IBM i (AS/400)](https://datahubusa.com/ibm-i-as400): IBM i support, modernization, and hybrid integration.
+- [IBM Power](https://datahubusa.com/ibm-power): IBM Power Systems consulting, implementation, and upgrade roadmaps.
+- [Hybrid Cloud with Red Hat](https://datahubusa.com/hybrid-cloud-with-red-hat): Red Hat OpenShift and Ansible automation lifecycle delivery.
 
-## GRC services
+## GRC Services
 
-- [GRC Consulting](https://www.datahubusa.com/grc-consulting)
-- [Operational Risk Management](https://www.datahubusa.com/operation-risk-managment)
-- [IT Governance](https://www.datahubusa.com/it-governance)
-- [Internal Audit](https://www.datahubusa.com/internal-audit)
-- [Financial Control Management](https://www.datahubusa.com/financial-control-management)
-- [Data Privacy](https://www.datahubusa.com/data-privacy)
-- [Business Continuity Management](https://www.datahubusa.com/business-continuity-managment)
-- [Regulatory Compliance Management](https://www.datahubusa.com/regulatory-compliance-management)
+- [GRC Consulting](https://datahubusa.com/grc-consulting)
+- [Operational Risk Management](https://datahubusa.com/operation-risk-managment)
+- [IT Governance](https://datahubusa.com/it-governance)
+- [Internal Audit](https://datahubusa.com/internal-audit)
+- [Financial Control Management](https://datahubusa.com/financial-control-management)
+- [Data Privacy](https://datahubusa.com/data-privacy)
+- [Business Continuity Management](https://datahubusa.com/business-continuity-managment)
+- [Regulatory Compliance Management](https://datahubusa.com/regulatory-compliance-management)
 
 ## Industries
 
-- [Banking](https://www.datahubusa.com/banking)
-- [Healthcare](https://www.datahubusa.com/healthcare-3)
-- [Insurance](https://www.datahubusa.com/insurance)
-- [Energy](https://www.datahubusa.com/energy)
-- [Manufacturing](https://www.datahubusa.com/manufacturing)
-- [Retail](https://www.datahubusa.com/retail)
-- [Financial Services](https://www.datahubusa.com/financial-services)
-- [Telecommunications](https://www.datahubusa.com/tellcumacation)
+- [Banking](https://datahubusa.com/banking)
+- [Healthcare](https://datahubusa.com/healthcare-3)
+- [Insurance](https://datahubusa.com/insurance)
+- [Energy](https://datahubusa.com/energy)
+- [Manufacturing](https://datahubusa.com/manufacturing)
+- [Retail](https://datahubusa.com/retail)
+- [Financial Services](https://datahubusa.com/financial-services)
+- [Telecommunications](https://datahubusa.com/tellcumacation)
 
-## Company
+## Company & Blog
 
-- [Our Mission](https://www.datahubusa.com/our-mission)
-- [Technology Partners](https://www.datahubusa.com/partners)
-- [News and Blog](https://www.datahubusa.com/news-blog)
+- [Our Mission](https://datahubusa.com/our-mission): Leadership message, consulting methodology, and core practices.
+- [Core Values](https://datahubusa.com/core-values): Customer focus, teamwork, innovation, integrity, excellence, and diversity.
+- [Giving Back](https://datahubusa.com/giving-back): Quarterly commitment supporting St. Jude Children's Research Hospital.
+- [Transformation Hub](https://datahubusa.com/transformation-hub): Strategic consulting, digital roadmaps, and agile delivery framework.
+- [Technology Partners](https://datahubusa.com/partners): Partnerships including IBM, Red Hat, AWS, Microsoft, Cisco, Google Cloud, Snowflake, and Salesforce.
+- [News and Blog](https://datahubusa.com/news-blog): Technical articles on Kubernetes, AI/LLM infrastructure, cloud-native systems, mainframes, and compliance.
+- [LLM Serving on CPU-Only Kubernetes with llama.cpp](https://datahubusa.com/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft)
+- [Cloud Native Applications](https://datahubusa.com/cloud-native-applications)
+- [IBM Z Mainframes Today & Future with Red Hat Ansible](https://datahubusa.com/the-transformation-of-mainframes-ibm-z-today-and-the-future-with-red-hat-ansible)
+- [Compliance Regulations for 2023](https://datahubusa.com/regulations-for-2023)

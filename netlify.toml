@@ -32,6 +32,17 @@
   force = true
 
 [[redirects]]
+  from = "/jim-api/*"
+  to = "https://monte-robot-ist-thou.trycloudflare.com/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/jim-widget.js"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
+
+[[redirects]]
   from = "/*"
   to = "/.netlify/functions/server"
   status = 200
@@ -65,3 +76,27 @@
   for = "/sitemap.xml"
   [headers.values]
     Cache-Control = "public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000"
+
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    Cache-Control = "public, max-age=86400, s-maxage=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+
+[[headers]]
+  for = "/*.zip"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/images/2022/12/layout*.json"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"

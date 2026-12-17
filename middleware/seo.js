@@ -26,12 +26,51 @@ router.use((req, res, next) => {
   res.redirect(301, (target || '/') + query);
 });
 
+function canonicalSiteUrl() {
+  return (process.env.SITE_URL || 'https://datahubusa.com')
+    .replace('://www.datahubusa.com', '://datahubusa.com')
+    .replace(/\/+$/, '');
+}
+
 // robots.txt
 router.get('/robots.txt', (req, res) => {
   res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000');
   res.type('text/plain');
-  const siteUrl = process.env.SITE_URL || 'https://www.datahubusa.com';
+  const siteUrl = canonicalSiteUrl();
   res.send(`User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /debug-env
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
 Allow: /
 Disallow: /api/
 
@@ -42,18 +81,17 @@ Sitemap: ${siteUrl}/sitemap.xml
 // sitemap.xml (indexable pages only)
 router.get('/sitemap.xml', (req, res) => {
   res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000');
-  const siteUrl = process.env.SITE_URL || 'https://www.datahubusa.com';
+  const siteUrl = canonicalSiteUrl();
   const postDates = {};
   blogPosts.forEach(post => { postDates['/' + post.slug] = String(post.date).split(' ')[0]; });
 
   const urls = Object.keys(seoData)
     .filter(path => !seoData[path].noindex)
     .map(path => {
-      const lastmod = postDates[path] ? `\n    <lastmod>${postDates[path]}</lastmod>` : '';
+      const modDate = seoData[path].lastmod || postDates[path];
+      const lastmod = modDate ? `\n    <lastmod>${modDate}</lastmod>` : '';
       return `  <url>
     <loc>${siteUrl}${path}</loc>${lastmod}
-    <changefreq>monthly</changefreq>
-    <priority>${path === '/' ? '1.0' : path === '/contact-2' ? '0.9' : '0.8'}</priority>
   </url>`;
     });
 

@@ -405,6 +405,7 @@
     ]
   },
   "/banking": {
+    "service": "Banking IT, Security & GRC Solutions",
     "sections": [
       { "h": "What are the biggest technology priorities for banks?", "p": [
         "Banks need to modernize digital services while protecting customer data and meeting heavy regulation, often on top of decades-old core systems. Most technology decisions have to balance customer experience, risk and cost at the same time.",
@@ -426,6 +427,7 @@
     ]
   },
   "/healthcare-3": {
+    "service": "Healthcare IT Security & HIPAA Compliance",
     "sections": [
       { "h": "What does HIPAA require for IT security?", "p": [
         "The HIPAA Security Rule requires covered entities and their business associates to protect electronic protected health information (ePHI) with administrative, physical and technical safeguards. A documented risk analysis is required and is a common starting point for any compliance review.",
@@ -448,6 +450,7 @@
     ]
   },
   "/insurance": {
+    "service": "Insurance IT Security, Analytics & Compliance",
     "sections": [
       { "h": "How is technology changing the insurance industry?", "p": [
         "Insurers are moving away from legacy policy systems so they can launch products faster, process claims with less manual work and price risk using better data. Customers increasingly expect the same digital service from insurers as from banks and retailers.",
@@ -468,6 +471,7 @@
     ]
   },
   "/energy": {
+    "service": "Energy & Industrial OT/ICS Security & Analytics",
     "sections": [
       { "h": "Why is operational technology security different for energy companies?", "p": [
         "Operational technology (OT), including SCADA and industrial control systems, runs physical equipment. A failure can affect safety and supply as well as data, and these systems often cannot be patched or restarted as easily as office IT.",
@@ -488,6 +492,7 @@
     ]
   },
   "/manufacturing": {
+    "service": "Smart Manufacturing, AI & OT Security",
     "sections": [
       { "h": "What is Industry 4.0 in manufacturing?", "p": [
         "Industry 4.0 is the use of connected sensors, data and AI to make factories more automated and responsive. Machines report their condition in real time, so teams can predict failures, catch quality problems sooner and adjust production to demand.",
@@ -510,6 +515,7 @@
     ]
   },
   "/retail": {
+    "service": "Retail Security, Analytics & Omnichannel IT",
     "sections": [
       { "h": "What does omnichannel retail require from IT?", "p": [
         "Omnichannel retail means customers can browse, buy and return across stores, websites and apps without friction. To make that work, inventory, pricing, orders and customer profiles need to be accurate and shared across every channel in near real time.",
@@ -531,6 +537,7 @@
     ]
   },
   "/financial-services": {
+    "service": "Financial Services Data, AI & Compliance",
     "sections": [
       { "h": "What do broker-dealers and investment advisers need from their technology?", "p": [
         "They need reliable data, strong security and records that stand up to regulators. Broker-dealers and registered investment advisers answer to different rules but share the same basic needs: protect client information, supervise activity and retain evidence.",
@@ -552,6 +559,7 @@
     ]
   },
   "/tellcumacation": {
+    "service": "Telecommunications Security & Infrastructure",
     "sections": [
       { "h": "Why is data central to modern telecom networks?", "p": [
         "Networks produce huge volumes of telemetry, and 5G and connected devices add much more. Telecom operators use this data to detect faults before customers notice them, plan capacity and reduce churn.",
@@ -570,6 +578,83 @@
       { "label": "Analytics", "url": "/analytics" },
       { "label": "Cloud Adoption", "url": "/cloud-adoption" },
       { "label": "AI/ML Problem Solving", "url": "/problem-solving" }
+    ]
+  },
+  "/our-mission": {
+    "sections": [
+      { "h": "How DataHub partners with enterprise teams", "p": [
+        "Operating from Chicago, Illinois and London, UK, DataHub helps regulated and data-intensive organizations align technology architecture with measurable business goals across Governance, Risk and Compliance (GRC), enterprise security, hybrid cloud, DevOps, and analytics.",
+        "Rather than treating risk, cloud modernization, and data engineering as disconnected projects, our consultants work directly alongside executive leadership, security officers, and engineering teams to deliver systems that remain maintainable and audit-ready after handoff."
+      ] },
+      { "h": "Key practice areas we deliver", "items": [
+        "Governance, Risk & Compliance (GRC) frameworks and IBM OpenPages implementation",
+        "Zero Trust security architectures, identity & access management, and data privacy",
+        "Hybrid and multi-cloud adoption across IBM, Red Hat OpenShift, AWS, Microsoft Azure, and Google Cloud",
+        "Predictive and prescriptive analytics, data engineering, and applied AI/ML"
+      ] }
+    ],
+    "related": [
+      { "label": "Transformation Hub", "url": "/transformation-hub" },
+      { "label": "GRC Solutions", "url": "/riskgrc" },
+      { "label": "Data Security", "url": "/security" },
+      { "label": "Technology Partners", "url": "/partners" }
+    ]
+  },
+  "/core-values": {
+    "sections": [
+      { "h": "Putting our core values into engineering practice", "p": [
+        "At DataHub, customer focus, teamwork, innovation, integrity, excellence, and diversity shape how we scope projects, design architectures, and support client operations in the US and the UK.",
+        "In regulated industries such as banking, healthcare, insurance, and energy, integrity and accountability are operational requirements. Our teams document control evidence, maintain transparent communication, and engineer repeatable solutions."
+      ] }
+    ],
+    "related": [
+      { "label": "Our Mission", "url": "/our-mission" },
+      { "label": "Giving Back", "url": "/giving-back" },
+      { "label": "GRC Consulting", "url": "/grc-consulting" },
+      { "label": "Contact Us", "url": "/contact-2" }
+    ]
+  },
+  "/giving-back": {
+    "sections": [
+      { "h": "Ongoing commitment to community impact", "p": [
+        "DataHub believes enterprise technology firms have a responsibility to invest in the communities where their teams and clients live and work. Through quarterly profit contributions to St. Jude Children's Research Hospital, our team supports medical research and care for children and families facing life-threatening illnesses.",
+        "As DataHub grows across our Chicago headquarters and London office, community partnership remains an active pillar alongside our engineering and consulting work."
+      ] }
+    ],
+    "related": [
+      { "label": "Our Mission", "url": "/our-mission" },
+      { "label": "Core Values", "url": "/core-values" },
+      { "label": "Healthcare IT Security", "url": "/healthcare-3" },
+      { "label": "Contact Us", "url": "/contact-2" }
+    ]
+  },
+  "/transformation-hub": {
+    "service": "Enterprise Digital Transformation Consulting",
+    "sections": [
+      { "h": "From legacy assessment to production delivery", "p": [
+        "DataHub's Transformation Hub brings together executive advisory, architecture modernization, financial modeling, and agile delivery under one engagement model. Teams gain a clear path from legacy systems—including IBM i (AS/400), IBM Power, and enterprise databases—to secure hybrid cloud and AI-enabled platforms.",
+        "Every engagement pairs business stakeholders with senior systems integrators so governance, security controls, and FinOps accountability are built in from day one."
+      ] }
+    ],
+    "related": [
+      { "label": "Cloud Adoption", "url": "/cloud-adoption" },
+      { "label": "DevOps Consulting", "url": "/data-management" },
+      { "label": "IBM Power Systems", "url": "/ibm-power" },
+      { "label": "Application Development", "url": "/application-development" }
+    ]
+  },
+  "/partners": {
+    "sections": [
+      { "h": "How our partner ecosystem benefits clients", "p": [
+        "Enterprise modernization rarely relies on a single vendor. DataHub maintains certified engineering and integration expertise across IBM, Red Hat, AWS, Microsoft Azure, Google Cloud, Cisco, Snowflake, Cockroach Labs, Salesforce, and Versa Networks so clients can adopt best-fit components without vendor lock-in.",
+        "Our consultants integrate cloud platforms, data warehouses, security controls, and GRC tooling into cohesive production architectures backed by our Chicago and London delivery teams."
+      ] }
+    ],
+    "related": [
+      { "label": "Hybrid Cloud with Red Hat", "url": "/hybrid-cloud-with-red-hat" },
+      { "label": "IBM Power Systems", "url": "/ibm-power" },
+      { "label": "Cloud Adoption", "url": "/cloud-adoption" },
+      { "label": "Data Security", "url": "/security" }
     ]
   }
 }

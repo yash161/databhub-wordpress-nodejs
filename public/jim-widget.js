@@ -8,7 +8,7 @@
   "use strict";
 
   // ---- Config -------------------------------------------------------
-  var API_BASE = "https://demonstrated-brakes-meet-race.trycloudflare.com";
+  var API_BASE = "/jim-api"; // same-origin; Netlify proxies to the tunnel (netlify.toml)
   var CHAT_ENDPOINT = API_BASE + "/chat";
   var HEALTH_ENDPOINT = API_BASE + "/health";
   var OFFLINE_MSG = "Jim is offline right now. Please contact info@datahubusa.com.";

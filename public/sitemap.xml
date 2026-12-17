@@ -1,218 +1,155 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.datahubusa.com/</loc>
+    <loc>https://datahubusa.com/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://datahubusa.com/our-mission</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://datahubusa.com/core-values</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://datahubusa.com/giving-back</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://datahubusa.com/riskgrc</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/our-mission</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.datahubusa.com/core-values</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.datahubusa.com/giving-back</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.datahubusa.com/riskgrc</loc>
+    <loc>https://datahubusa.com/security</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/security</loc>
+    <loc>https://datahubusa.com/analytics</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/analytics</loc>
+    <loc>https://datahubusa.com/cloud-adoption</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/cloud-adoption</loc>
+    <loc>https://datahubusa.com/data-management</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/data-management</loc>
+    <loc>https://datahubusa.com/problem-solving</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/problem-solving</loc>
+    <loc>https://datahubusa.com/application-development</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/application-development</loc>
+    <loc>https://datahubusa.com/ibm-i-as400</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/ibm-i-as400</loc>
+    <loc>https://datahubusa.com/ibm-power</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/ibm-power</loc>
+    <loc>https://datahubusa.com/hybrid-cloud-with-red-hat</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/hybrid-cloud-with-red-hat</loc>
+    <loc>https://datahubusa.com/grc-consulting</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/grc-consulting</loc>
+    <loc>https://datahubusa.com/operation-risk-managment</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/operation-risk-managment</loc>
+    <loc>https://datahubusa.com/it-governance</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/it-governance</loc>
+    <loc>https://datahubusa.com/internal-audit</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/internal-audit</loc>
+    <loc>https://datahubusa.com/financial-control-management</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/financial-control-management</loc>
+    <loc>https://datahubusa.com/data-privacy</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/data-privacy</loc>
+    <loc>https://datahubusa.com/business-continuity-managment</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/business-continuity-managment</loc>
+    <loc>https://datahubusa.com/regulatory-compliance-management</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/regulatory-compliance-management</loc>
+    <loc>https://datahubusa.com/banking</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/banking</loc>
+    <loc>https://datahubusa.com/healthcare-3</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/healthcare-3</loc>
+    <loc>https://datahubusa.com/insurance</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/insurance</loc>
+    <loc>https://datahubusa.com/energy</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/energy</loc>
+    <loc>https://datahubusa.com/manufacturing</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/manufacturing</loc>
+    <loc>https://datahubusa.com/retail</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/retail</loc>
+    <loc>https://datahubusa.com/financial-services</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/financial-services</loc>
+    <loc>https://datahubusa.com/tellcumacation</loc>
     <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/tellcumacation</loc>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://datahubusa.com/partners</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/partners</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://datahubusa.com/contact-2</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/contact-2</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://datahubusa.com/news-blog</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/news-blog</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://datahubusa.com/transformation-hub</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/transformation-hub</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://datahubusa.com/regulations-for-2023</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/regulations-for-2023</loc>
-    <lastmod>2023-03-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.datahubusa.com/the-transformation-of-mainframes-ibm-z-today-and-the-future-with-red-hat-ansible</loc>
+    <loc>https://datahubusa.com/the-transformation-of-mainframes-ibm-z-today-and-the-future-with-red-hat-ansible</loc>
     <lastmod>2023-11-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.datahubusa.com/cloud-native-applications</loc>
+    <loc>https://datahubusa.com/cloud-native-applications</loc>
     <lastmod>2024-01-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://datahubusa.com/llm-serving-on-cpu-only-kubernetes-with-llama-cpp-15x-faster-ttft</loc>
+    <lastmod>2026-11-17</lastmod>
   </url>
 </urlset>

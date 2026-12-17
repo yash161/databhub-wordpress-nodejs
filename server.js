@@ -12,8 +12,14 @@ const PORT = process.env.PORT || 3000;
 // Security headers (relaxed for inline styles/scripts and external fonts)
 app.use(helmet({
   contentSecurityPolicy: false,
-  crossOriginEmbedderPolicy: false
+  crossOriginEmbedderPolicy: false,
+  referrerPolicy: { policy: 'strict-origin-when-cross-origin' }
 }));
+
+app.use((req, res, next) => {
+  res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  next();
+});
 
 // Compression
 app.use(compression());
@@ -61,8 +67,10 @@ app.use((req, res, next) => {
   res.locals.seoData = seoData;
   res.locals.pageContent = pageContent;
   res.locals.currentPath = req.path;
-  // The live site is served on www; the bare domain only redirects there
-  res.locals.siteUrl = (process.env.SITE_URL || 'https://www.datahubusa.com').replace('://datahubusa.com', '://www.datahubusa.com');
+  // Canonical live host on Netlify is https://datahubusa.com (www 301-redirects here)
+  res.locals.siteUrl = (process.env.SITE_URL || 'https://datahubusa.com')
+    .replace('://www.datahubusa.com', '://datahubusa.com')
+    .replace(/\/+$/, '');
   res.locals.gaTrackingId = process.env.GA_TRACKING_ID || '';
   next();
 });
@@ -96,18 +104,6 @@ app.use((req, res) => {
     metaDescription: '',
     canonicalUrl: '',
     noindex: true
-  });
-});
-
-// Debug route
-app.get('/debug-env', (req, res) => {
-  res.json({
-    cwd: process.cwd(),
-    dirname: __dirname,
-    viewsDir: app.get('views'),
-    viewsExists: fs.existsSync(app.get('views')),
-    cwdFiles: fs.existsSync(process.cwd()) ? fs.readdirSync(process.cwd()) : [],
-    dirnameFiles: fs.existsSync(__dirname) ? fs.readdirSync(__dirname) : []
   });
 });
 
