@@ -14,8 +14,8 @@
   <link rel="apple-touch-icon" href="/images/2022/12/cropped-logo-6-1-180x180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=20261217">
   <script src="https://cdn.lordicon.com/lordicon.js" defer></script>
   <% if (gaTrackingId) { %>
   <script async src="https://www.googletagmanager.com/gtag/js?id=<%= gaTrackingId %>"></script>
@@ -23,6 +23,8 @@
   <% } %>
 </head>
 <body>
+  <%# email_off stops Cloudflare from replacing email links with a broken /cdn-cgi/ address %>
+  <!--email_off-->
   <%- include('../partials/header') %>
   <main>
     <%- body %>
@@ -30,7 +32,8 @@
   </main>
   <%- include('../partials/contact-cta') %>
   <%- include('../partials/footer') %>
-  <script src="/js/main.js"></script>
+  <!--/email_off-->
+  <script src="/js/main.js?v=20261217"></script>
   <script src="/jim-widget.js" defer></script>
 </body>
 </html>

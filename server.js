@@ -61,8 +61,8 @@ app.use((req, res, next) => {
   res.locals.seoData = seoData;
   res.locals.pageContent = pageContent;
   res.locals.currentPath = req.path;
-  // The live site is served on www; the bare domain only redirects there
-  res.locals.siteUrl = (process.env.SITE_URL || 'https://www.datahubusa.com').replace('://datahubusa.com', '://www.datahubusa.com');
+  // The live site is served on the bare domain; www only redirects there
+  res.locals.siteUrl = (process.env.SITE_URL || 'https://datahubusa.com').replace('://www.', '://');
   res.locals.gaTrackingId = process.env.GA_TRACKING_ID || '';
   next();
 });

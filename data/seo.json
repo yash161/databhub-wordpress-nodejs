@@ -193,8 +193,28 @@
     "description": "Explore DataHub's capabilities across GRC, security, analytics, cloud, DevOps and application development in one place. Start a conversation.",
     "canonical": "/transformation-hub"
   },
+  "/compliance-deadlines-2027": {
+    "title": "Compliance Deadlines for 2027: US Guide | DataHub",
+    "description": "Key compliance dates for 2027: California automated decision rules, SEC Regulation S-P, HIPAA, CMMC and Illinois AI law. See what applies now.",
+    "canonical": "/compliance-deadlines-2027"
+  },
+  "/grc-audit-preparation-checklist": {
+    "title": "GRC Audit Checklist: How to Prepare in 8 Steps | DataHub",
+    "description": "Prepare for a GRC audit in eight steps: confirm scope, assign owners, collect evidence, test samples and fix gaps before the auditor arrives.",
+    "canonical": "/grc-audit-preparation-checklist"
+  },
+  "/hipaa-security-rule-checklist": {
+    "title": "HIPAA Security Rule Checklist: Now vs Proposed | DataHub",
+    "description": "What the HIPAA Security Rule requires today, what the proposed update would change, and a practical checklist to protect patient data.",
+    "canonical": "/hipaa-security-rule-checklist"
+  },
+  "/ibm-i-7-4-end-of-support": {
+    "title": "IBM i 7.4 End of Support: Your Options | DataHub",
+    "description": "IBM i 7.4 standard support ended September 30, 2026. Compare upgrading to 7.5 or 7.6, a Service Extension, hosted Power and modernization.",
+    "canonical": "/ibm-i-7-4-end-of-support"
+  },
   "/regulations-for-2023": {
-    "title": "Compliance Regulations for 2023: What Changed | DataHub",
+    "title": "2023 Compliance Outlook: SEC Fines and GRC | DataHub",
     "description": "A closer look at the 2023 compliance and regulatory landscape from DataHub, a systems integration firm focused on GRC.",
     "canonical": "/regulations-for-2023"
   },

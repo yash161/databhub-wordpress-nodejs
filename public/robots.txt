@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://www.datahubusa.com/sitemap.xml
+Sitemap: https://datahubusa.com/sitemap.xml
