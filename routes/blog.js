@@ -1,6 +1,7 @@
 const express = require('express');
 const router = express.Router();
-const blogPosts = require('../data/blog-posts.json');
+// Newest first, whatever the order in the file
+const blogPosts = require('../data/blog-posts.json').slice().sort((a, b) => new Date(b.date) - new Date(a.date));
 const seoData = require('../data/seo.json');
 
 function getSeo(path) {

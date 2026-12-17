@@ -33,7 +33,13 @@
 
 [[redirects]]
   from = "/jim-api/*"
-  to = "https://monte-robot-ist-thou.trycloudflare.com/:splat"
+  to = "https://forgotten-liability-meaningful-resolve.trycloudflare.com/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/helpster-api/*"
+  to = "https://forgotten-liability-meaningful-resolve.trycloudflare.com/:splat"
   status = 200
   force = true
 

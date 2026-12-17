@@ -1,5 +1,5 @@
 <!-- Blog Listing -->
-<section class="page-hero" style="background-image: url('/images/2023/02/shutterstock_381746308-scaled.jpg');">
+<section class="page-hero" style="background-image: url('/images/2023/02/shutterstock_381746308-scaled.webp');">
   <div class="container">
     <h1 class="page-hero-title">News &amp; Blog</h1>
     <p class="page-hero-subtitle">The latest in IT security, compliance, and innovation</p>
@@ -7,12 +7,13 @@
 </section>
 <section class="page-content">
   <div class="container">
+    <h2 style="font-family: Montserrat, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 36px; line-height: 1.2; color: #0A65FF; margin-bottom: 30px;">Latest Guides and News</h2>
     <div class="blog-grid">
       <% (typeof posts !== 'undefined' ? posts : []).forEach(function(post) { %>
       <div class="blog-card fade-in">
         <div class="blog-card-body">
           <div class="blog-card-date"><%= new Date(post.date).toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'}) %></div>
-          <h2><a href="/<%= post.slug %>"><%= post.title %></a></h2>
+          <h3 class="h4"><a href="/<%= post.slug %>"><%= post.title %></a></h3>
           <p><%= post.excerpt.replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&#\d+;/g,'') %></p>
           <a href="/<%= post.slug %>" class="read-more">Read More →</a>
         </div>
@@ -34,7 +35,7 @@
       <div class="blog-card fade-in" style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(10, 101, 255, 0.15);">
         <div class="blog-card-body">
           <div class="blog-card-date" style="color: #0A65FF; font-family: Montserrat, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 600; margin-bottom: 10px;"><%= new Date(post.date).toLocaleDateString('en-US', {year: 'numeric', month: 'long', day: 'numeric'}) %></div>
-          <h3><a href="/<%= post.slug %>" style="color: #0A65FF; font-family: Montserrat, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 18px; text-decoration: none;"><%= post.title %></a></h3>
+          <h3 class="h4"><a href="/<%= post.slug %>" style="color: #0A65FF; font-family: Montserrat, Helvetica, Arial, sans-serif; font-weight: 700; font-size: 18px; text-decoration: none;"><%= post.title %></a></h3>
           <p style="font-family: Montserrat, Helvetica, Arial, sans-serif; color: #ffffff; font-size: 14px; line-height: 1.6; margin-top: 10px;"><%= post.excerpt.replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&#\d+;/g,'') %></p>
           <a href="/<%= post.slug %>" class="read-more" style="color: #0A65FF; font-family: Montserrat, Helvetica, Arial, sans-serif; font-weight: 600; display: inline-block; margin-top: 15px;">Read More →</a>
         </div>

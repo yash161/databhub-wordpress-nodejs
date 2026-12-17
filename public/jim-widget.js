@@ -1,5 +1,5 @@
 /*!
- * Jim — DataHub AI Assistant Widget
+ * Helpster — DataHub AI Assistant Widget
  * Vanilla JS, zero dependencies. Fully isolated via Shadow DOM.
  * Safe to drop on any page: creates exactly one element (#jim-chat-root)
  * and touches nothing else in the document.
@@ -11,7 +11,7 @@
   var API_BASE = "/jim-api"; // same-origin; Netlify proxies to the tunnel (netlify.toml)
   var CHAT_ENDPOINT = API_BASE + "/chat";
   var HEALTH_ENDPOINT = API_BASE + "/health";
-  var OFFLINE_MSG = "Jim is offline right now. Please contact info@datahubusa.com.";
+  var OFFLINE_MSG = "Helpster is offline right now. Please contact info1@datahubusa.com.";
   var REQUEST_TIMEOUT_MS = 30000;
   var STORAGE_KEY = "jim_chat_history_v1";
   var MAX_HISTORY_TURNS = 6;
@@ -142,17 +142,17 @@
   var root = document.createElement("div");
   root.className = "jim-wrap";
   root.innerHTML =
-    '<div class="jim-label" id="jim-label">Chat with Jim 👋</div>' +
-    '<button class="jim-launcher" id="jim-launcher" aria-label="Open chat with Jim" type="button">' +
+    '<div class="jim-label" id="jim-label">Chat with Helpster 👋</div>' +
+    '<button class="jim-launcher" id="jim-launcher" aria-label="Open chat with Helpster" type="button">' +
       '<div class="jim-pulse"></div>' +
       '<span class="jim-chat-icon">' + ICON_CHAT + '</span>' +
       '<span class="jim-close-icon">' + ICON_CLOSE + '</span>' +
     '</button>' +
-    '<div class="jim-panel" id="jim-panel" role="dialog" aria-label="Chat with Jim">' +
+    '<div class="jim-panel" id="jim-panel" role="dialog" aria-label="Chat with Helpster">' +
       '<div class="jim-header">' +
         '<div class="jim-avatar">' + ICON_JIM_HEAD + '</div>' +
         '<div class="jim-header-text">' +
-          '<div class="jim-header-title">Jim</div>' +
+          '<div class="jim-header-title">Helpster</div>' +
           '<div class="jim-header-sub"><span class="jim-dot" id="jim-status-dot"></span><span id="jim-status-text">DataHub Assistant</span></div>' +
         '</div>' +
         '<button class="jim-header-close" id="jim-header-close" aria-label="Close chat" type="button">' + ICON_X + '</button>' +
@@ -160,10 +160,10 @@
       '<div class="jim-messages" id="jim-messages"></div>' +
       '<div class="jim-suggestions" id="jim-suggestions"></div>' +
       '<div class="jim-inputbar">' +
-        '<textarea class="jim-textarea" id="jim-input" rows="1" maxlength="1000" placeholder="Ask Jim about DataHub..."></textarea>' +
+        '<textarea class="jim-textarea" id="jim-input" rows="1" maxlength="1000" placeholder="Ask Helpster about DataHub..."></textarea>' +
         '<button class="jim-send" id="jim-send" aria-label="Send message" type="button">' + ICON_SEND + '</button>' +
       '</div>' +
-      '<div class="jim-footer-note">Jim can make mistakes. Verify important info with our team.</div>' +
+      '<div class="jim-footer-note">Helpster can make mistakes. Verify important info with our team.</div>' +
     '</div>';
 
   shadow.appendChild(root);
@@ -219,16 +219,26 @@
       .replace(/'/g, "&#39;");
   }
 
-  // Turn plain text into safe HTML: escape, then linkify bare URLs, then \n -> <br>
+  // Turn plain text into safe HTML: escape, convert Markdown links, linkify bare URLs, then \n -> <br>
   function formatAnswer(text) {
     var escaped = escapeHtml(text);
+    var placeholders = [];
+    // Protect explicit Markdown links [label](https://...) before bare-URL matching
+    var withMd = escaped.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/gi, function (_, label, url) {
+      var token = "\u0000LINK" + placeholders.length + "\u0000";
+      placeholders.push('<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + label + "</a>");
+      return token;
+    });
     var urlRegex = /((https?:\/\/|www\.)[^\s<]+)/gi;
-    var linked = escaped.replace(urlRegex, function (match) {
+    var linked = withMd.replace(urlRegex, function (match) {
       var href = match.indexOf("http") === 0 ? match : "https://" + match;
       // strip trailing punctuation from the visible/href URL
       var trail = "";
       var cleaned = href.replace(/[.,;:!?)]+$/, function (p) { trail = p; return ""; });
       return '<a href="' + cleaned + '" target="_blank" rel="noopener noreferrer">' + match.replace(/[.,;:!?)]+$/, "") + '</a>' + trail;
+    });
+    linked = linked.replace(/\u0000LINK(\d+)\u0000/g, function (_, idx) {
+      return placeholders[Number(idx)] || "";
     });
     return linked.replace(/\n/g, "<br>");
   }
@@ -343,7 +353,7 @@
   function greetIfEmpty() {
     if (messagesEl.childNodes.length === 0) {
       addBotMessage(
-        "Hi, I'm Jim 👋 I can answer questions about DataHub's services, industries, and how to get in touch. What would you like to know?",
+        "Hi, I'm Helpster 👋 I can answer questions about DataHub's services, industries, and how to get in touch. What would you like to know?",
         null,
         false
       );
@@ -388,7 +398,7 @@
     if (!text || isSending) return;
 
     if (text.length > 1000) {
-      addBotMessage("That message is a little long — could you shorten it to under 1000 characters?", null, true);
+      addBotMessage("That message is over 1,000 characters. Could you shorten it and try again?", null, true);
       return;
     }
 
@@ -454,10 +464,10 @@
     isOpen = true;
     panel.classList.add("jim-open");
     launcher.classList.add("jim-open");
-    launcher.setAttribute("aria-label", "Close chat with Jim");
+    launcher.setAttribute("aria-label", "Close chat with Helpster");
     label.classList.remove("jim-show");
     greetIfEmpty();
-    if (apiOnline === null) checkHealth();
+    if (!apiOnline) checkHealth();
     setTimeout(function () { inputEl.focus(); }, 180);
   }
 
@@ -465,7 +475,7 @@
     isOpen = false;
     panel.classList.remove("jim-open");
     launcher.classList.remove("jim-open");
-    launcher.setAttribute("aria-label", "Open chat with Jim");
+    launcher.setAttribute("aria-label", "Open chat with Helpster");
   }
 
   function togglePanel() {

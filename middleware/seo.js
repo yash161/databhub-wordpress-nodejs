@@ -36,7 +36,7 @@ function canonicalSiteUrl() {
 router.get('/robots.txt', (req, res) => {
   res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000');
   res.type('text/plain');
-  const siteUrl = canonicalSiteUrl();
+  const siteUrl = res.locals.siteUrl || canonicalSiteUrl();
   res.send(`User-agent: *
 Allow: /
 Disallow: /api/
@@ -81,7 +81,7 @@ Sitemap: ${siteUrl}/sitemap.xml
 // sitemap.xml (indexable pages only)
 router.get('/sitemap.xml', (req, res) => {
   res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=604800, stale-while-revalidate=2592000');
-  const siteUrl = canonicalSiteUrl();
+  const siteUrl = res.locals.siteUrl || canonicalSiteUrl();
   const postDates = {};
   blogPosts.forEach(post => { postDates['/' + post.slug] = String(post.date).split(' ')[0]; });
 

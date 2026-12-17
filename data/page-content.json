@@ -13,13 +13,34 @@
         "Use a GRC platform such as IBM OpenPages to replace scattered spreadsheets",
         "Report risk and compliance status to leadership in one consistent format"
       ] },
-      { "p": [ "DataHub supports each stage, from advisory and framework design through technology enablement. Start with one area below, or talk to us about the program as a whole." ] }
+      { "p": [ "DataHub supports each stage, from advisory and framework design through technology enablement. Start with one area below, or talk to us about the program as a whole." ] },
+      { "h": "What should a GRC consulting project deliver?", "p": [
+        "Advice alone does not close gaps. By the end of a GRC project, your team should have working material it can run without outside help:"
+      ], "items": [
+        "A written view of where your program stands today, with gaps ranked by risk",
+        "One inventory that links each regulation to the controls that satisfy it",
+        "Named owners, test schedules and evidence requirements for every key control",
+        "Reports that show leadership what is on track and what is overdue",
+        "Training, so the process continues after the project ends"
+      ] },
+      { "h": "When is it time to move from spreadsheets to GRC software?", "p": [
+        "Spreadsheets work for a small program with one framework and a few owners. They start to fail when several teams test the same control, when evidence lives in email, or when nobody can say which version is current.",
+        "Software helps once the process is clear. Automating an unclear process usually makes it harder to fix, so agree on the framework and ownership first. DataHub works with IBM OpenPages, a GRC platform that brings risk, audit, policy and compliance records together."
+      ] },
+      { "h": "How long does it take to build a GRC program?", "p": [
+        "It depends on how many regulations, business units and systems are in scope. Most organizations do better by starting with one framework or one business area, proving the process there, and then extending it. That gives leadership something useful early, without waiting for a company-wide rollout."
+      ] },
+      { "h": "GRC consulting from Chicago", "p": [
+        "DataHub is based at 119 W. Hubbard St in Chicago and also has a London office. We help firms in banking, insurance, healthcare, energy and other regulated industries plan and improve their GRC programs. If an audit or a new regulation is driving your timeline, tell us the date and we can work back from it."
+      ] }
     ],
     "related": [
       { "label": "GRC Consulting", "url": "/grc-consulting" },
       { "label": "Data Security", "url": "/security" },
       { "label": "Regulatory Compliance", "url": "/regulatory-compliance-management" },
-      { "label": "GRC for Banking", "url": "/banking" }
+      { "label": "GRC for Banking", "url": "/banking" },
+      { "label": "Guide: GRC Audit Checklist", "url": "/grc-audit-preparation-checklist" },
+      { "label": "Guide: 2027 Compliance Deadlines", "url": "/compliance-deadlines-2027" }
     ]
   },
   "/grc-consulting": {
@@ -35,13 +56,21 @@
         "A prioritized roadmap based on regulatory exposure and business risk",
         "A common taxonomy so that risk, audit and compliance teams use the same language",
         "Selection and rollout of supporting technology, where it is justified"
+      ] },
+      { "h": "How to choose a GRC consulting firm", "items": [
+        "Ask who will do the work day to day, not only who attends the sales meeting",
+        "Look for experience with your regulators as well as with general frameworks",
+        "Ask to see a sample deliverable, such as a control inventory or a gap report",
+        "Check whether the firm is tied to one software product, and how it handles that",
+        "Agree how knowledge will be handed over to your own team"
       ] }
     ],
     "related": [
       { "label": "Operational Risk", "url": "/operation-risk-managment" },
       { "label": "Internal Audit", "url": "/internal-audit" },
       { "label": "Regulatory Compliance", "url": "/regulatory-compliance-management" },
-      { "label": "All GRC Solutions", "url": "/riskgrc" }
+      { "label": "All GRC Solutions", "url": "/riskgrc" },
+      { "label": "Guide: GRC Audit Checklist", "url": "/grc-audit-preparation-checklist" }
     ]
   },
   "/operation-risk-managment": {
@@ -108,7 +137,8 @@
       { "label": "Financial Controls", "url": "/financial-control-management" },
       { "label": "IT Governance", "url": "/it-governance" },
       { "label": "Operational Risk", "url": "/operation-risk-managment" },
-      { "label": "All GRC Solutions", "url": "/riskgrc" }
+      { "label": "All GRC Solutions", "url": "/riskgrc" },
+      { "label": "Guide: GRC Audit Checklist", "url": "/grc-audit-preparation-checklist" }
     ]
   },
   "/financial-control-management": {
@@ -149,13 +179,35 @@
         "Privacy impact assessments before new systems or uses go live",
         "Retention rules so that data is not kept longer than needed",
         "A breach response plan that meets each regulator's deadlines"
+      ] },
+      { "h": "Which privacy laws apply to your business?", "p": [
+        "That depends on whose data you hold, not only on where your office is. Common examples for US companies include:"
+      ], "items": [
+        "CCPA/CPRA: businesses that meet California's thresholds and handle California residents' personal information",
+        "HIPAA: healthcare providers, health plans and the vendors that handle patient data for them",
+        "Illinois BIPA: private organizations that collect biometric data such as fingerprints or face scans in Illinois",
+        "GDPR and UK GDPR: organizations offering goods or services to people in the EU or UK, wherever they are based"
+      ] },
+      { "h": "What is changing in California in 2027?", "p": [
+        "Under rules from the California Privacy Protection Agency, businesses that use automated decision-making technology for significant decisions must comply with new requirements from January 1, 2027. Risk assessment duties began on January 1, 2026, and the first submissions are due by April 1, 2028. Certain businesses must also certify cybersecurity audits, with the first deadline on April 1, 2028 for those with revenue above $100 million."
+      ] },
+      { "h": "Where to start if you have no privacy program", "items": [
+        "List the systems that hold personal data and who is responsible for each",
+        "Decide which laws apply, with help from legal counsel",
+        "Fix the highest risks first: unneeded data, open access and missing vendor contracts",
+        "Set up one process for access and deletion requests",
+        "Review the program whenever a new system or data use is planned"
+      ] },
+      { "h": "Privacy consulting from Chicago", "p": [
+        "DataHub is based in Chicago, with an office in London. We handle the technical and process side of privacy, alongside your legal advisers."
       ] }
     ],
     "related": [
       { "label": "Data Security", "url": "/security" },
       { "label": "Regulatory Compliance", "url": "/regulatory-compliance-management" },
       { "label": "Healthcare & HIPAA", "url": "/healthcare-3" },
-      { "label": "All GRC Solutions", "url": "/riskgrc" }
+      { "label": "All GRC Solutions", "url": "/riskgrc" },
+      { "label": "Guide: 2027 Compliance Deadlines", "url": "/compliance-deadlines-2027" }
     ]
   },
   "/business-continuity-managment": {
@@ -201,7 +253,8 @@
       { "label": "GRC Consulting", "url": "/grc-consulting" },
       { "label": "Data Privacy", "url": "/data-privacy" },
       { "label": "Financial Services", "url": "/financial-services" },
-      { "label": "All GRC Solutions", "url": "/riskgrc" }
+      { "label": "All GRC Solutions", "url": "/riskgrc" },
+      { "label": "Guide: 2027 Compliance Deadlines", "url": "/compliance-deadlines-2027" }
     ]
   },
   "/security": {
@@ -217,13 +270,35 @@
         "Centralize logs and alerts, so that threats are seen and acted on quickly",
         "Check cloud configurations continuously, since misconfiguration is a common cause of exposure",
         "Rehearse incident response before you need it"
+      ] },
+      { "h": "What does a security assessment cover?", "p": [
+        "A security assessment shows where you are exposed and what to fix first. Many assessments are organized around the NIST Cybersecurity Framework 2.0, which groups security work into six functions: Govern, Identify, Protect, Detect, Respond and Recover."
+      ], "items": [
+        "Identity: who has access, how they sign in, and which accounts have more rights than they need",
+        "Data: where sensitive information is stored, who can reach it and whether it is encrypted",
+        "Cloud: configuration, exposed services and how activity is logged",
+        "Detection: which events raise an alert, and who acts on it",
+        "Recovery: whether backups are protected and have been tested"
+      ] },
+      { "h": "How is zero trust usually rolled out?", "p": [
+        "Zero trust is a direction, not a single product, and it rarely happens in one step. A common order is to strengthen identity first, then control access to the most sensitive applications, then divide up the network, and finally automate policy decisions. Each stage reduces risk on its own, so the work can pause between stages without leaving a half-built system."
+      ] },
+      { "h": "What to ask a security consulting company", "items": [
+        "Which of our risks would you address first, and why?",
+        "Which of our existing tools can we keep?",
+        "What will our own team need to run this after you leave?",
+        "How will you measure whether risk has gone down?"
+      ] },
+      { "h": "Security consulting from Chicago", "p": [
+        "DataHub is a Chicago-based systems integrator. Our security work connects with compliance, cloud and data projects, so controls are designed for the systems you already run. We support organizations in banking, healthcare, insurance, energy, manufacturing and retail."
       ] }
     ],
     "related": [
       { "label": "Data Privacy", "url": "/data-privacy" },
       { "label": "Cloud Adoption", "url": "/cloud-adoption" },
       { "label": "GRC Solutions", "url": "/riskgrc" },
-      { "label": "Banking Security", "url": "/banking" }
+      { "label": "Banking Security", "url": "/banking" },
+      { "label": "Guide: HIPAA Security Rule", "url": "/hipaa-security-rule-checklist" }
     ]
   },
   "/analytics": {
@@ -245,7 +320,9 @@
       { "label": "AI/ML Problem Solving", "url": "/problem-solving" },
       { "label": "Cloud Adoption", "url": "/cloud-adoption" },
       { "label": "Financial Services", "url": "/financial-services" },
-      { "label": "Retail Analytics", "url": "/retail" }
+      { "label": "Retail Analytics", "url": "/retail" },
+      { "label": "Telecom", "url": "/tellcumacation" },
+      { "label": "Energy", "url": "/energy" }
     ]
   },
   "/cloud-adoption": {
@@ -263,13 +340,31 @@
         "Retain: keep it where it is for now",
         "Retire: switch it off"
       ] },
-      { "p": [ "Security, compliance and cost controls should be designed in from the start. Adding them after migration is usually slower and more expensive." ] }
+      { "p": [ "Security, compliance and cost controls should be designed in from the start. Adding them after migration is usually slower and more expensive." ] },
+      { "h": "What are the steps in a cloud migration?", "items": [
+        "Assess: list applications, their dependencies, and their security and compliance needs",
+        "Plan: choose an approach for each workload and group them into waves",
+        "Prepare: set up accounts, networking, identity, logging and cost controls",
+        "Migrate: start with a low-risk workload, learn from it, then continue wave by wave",
+        "Improve: adjust capacity, automate operations and switch off what is no longer used"
+      ] },
+      { "h": "Why do cloud costs end up higher than expected?", "p": [
+        "The usual causes are servers sized for their old peak load, test systems left running, data transfer charges nobody planned for, and no clear owner for each bill. Tagging resources by team and reviewing spending every month catches most of this early. This practice is known as FinOps."
+      ] },
+      { "h": "When is hybrid cloud the better choice?", "p": [
+        "Hybrid cloud often suits organizations with a mainframe or IBM Power system at the core, strict data location rules, or factory and branch systems that must keep running without an internet connection. Platforms such as Red Hat OpenShift let teams run applications the same way on-premises and in the cloud."
+      ] },
+      { "h": "Cloud consulting from Chicago", "p": [
+        "DataHub is a Chicago-based systems integrator working with Red Hat, IBM and AWS technology. We plan migrations together with the security and compliance requirements, so approval does not become the last-minute obstacle."
+      ] }
     ],
     "related": [
       { "label": "Hybrid Cloud with Red Hat", "url": "/hybrid-cloud-with-red-hat" },
       { "label": "DevOps", "url": "/data-management" },
       { "label": "Data Security", "url": "/security" },
-      { "label": "Application Development", "url": "/application-development" }
+      { "label": "Application Development", "url": "/application-development" },
+      { "label": "Insurance IT Solutions", "url": "/insurance" },
+      { "label": "Telecom Solutions", "url": "/tellcumacation" }
     ]
   },
   "/data-management": {
@@ -351,13 +446,38 @@
         "Move toward modular code and SQL access to Db2 for i",
         "Connect to cloud services for analytics, backup and disaster recovery",
         "Plan for skills, since experienced IBM i developers are increasingly hard to find"
+      ] },
+      { "h": "Is IBM i 7.4 still supported?", "p": [
+        "Standard support for IBM i 7.4 ended on September 30, 2026. IBM offers a Service Extension through September 30, 2029. IBM i 7.5 and 7.6 remain in standard support, with no end date announced.",
+        "Your hardware decides your options. IBM i 7.5 needs Power9 or later, and 7.6 needs Power10 or later. Power8 servers cannot run a release newer than 7.4."
+      ] },
+      { "h": "Which IBM i modernization option fits your business?", "items": [
+        "Upgrade: move to a supported release and keep the applications. Suits stable systems that mainly need security fixes and support",
+        "Extend: keep the core and add APIs, web screens or analytics. Suits systems that work well but are hard to use or connect",
+        "Rehost: move the workload to cloud-hosted IBM Power. Suits teams that want to leave the data center with few code changes",
+        "Refactor: restructure RPG and COBOL code in stages. Suits applications that still need frequent changes",
+        "Replace: move to a packaged system. Suits processes that are no longer unique to your business"
+      ] },
+      { "h": "What affects the cost of an IBM i project?", "items": [
+        "How much custom code you have, and how well it is documented",
+        "How many other systems exchange data with it",
+        "Whether the hardware also needs replacing",
+        "How much downtime the business can accept",
+        "Licensing for third-party software on the new release or server"
+      ] },
+      { "p": [
+        "An inventory of programs, interfaces and licenses is the best starting point, because it replaces guesses with real numbers."
+      ] },
+      { "h": "IBM i help from a Chicago team", "p": [
+        "DataHub is based in Chicago and works with IBM i, IBM Power and cloud platforms together. We can review your release level, hardware and applications, then set out your options with the trade-offs of each."
       ] }
     ],
     "related": [
       { "label": "IBM Power", "url": "/ibm-power" },
       { "label": "Application Development", "url": "/application-development" },
       { "label": "Cloud Adoption", "url": "/cloud-adoption" },
-      { "label": "Business Continuity", "url": "/business-continuity-managment" }
+      { "label": "Business Continuity", "url": "/business-continuity-managment" },
+      { "label": "Guide: IBM i 7.4 Support Options", "url": "/ibm-i-7-4-end-of-support" }
     ]
   },
   "/ibm-power": {
@@ -373,13 +493,17 @@
         "Software licensing impact of the new configuration",
         "High availability and disaster recovery targets",
         "Whether IBM Power Virtual Server suits some workloads in the cloud"
+      ] },
+      { "h": "Which Power servers can run a supported IBM i release?", "p": [
+        "IBM's system mapping shows Power8 servers stop at IBM i 7.4, which left standard support on September 30, 2026. Power9 runs up to IBM i 7.5. Power10 and Power11 run 7.5 and 7.6. If you are still on Power8, the operating system upgrade and the hardware decision need to be planned together."
       ] }
     ],
     "related": [
       { "label": "IBM i (AS/400)", "url": "/ibm-i-as400" },
       { "label": "Hybrid Cloud with Red Hat", "url": "/hybrid-cloud-with-red-hat" },
       { "label": "Cloud Adoption", "url": "/cloud-adoption" },
-      { "label": "Technology Partners", "url": "/partners" }
+      { "label": "Technology Partners", "url": "/partners" },
+      { "label": "Guide: IBM i 7.4 Support Options", "url": "/ibm-i-7-4-end-of-support" }
     ]
   },
   "/hybrid-cloud-with-red-hat": {
@@ -423,7 +547,9 @@
       { "label": "GRC Solutions", "url": "/riskgrc" },
       { "label": "Data Security", "url": "/security" },
       { "label": "Analytics", "url": "/analytics" },
-      { "label": "Operational Risk", "url": "/operation-risk-managment" }
+      { "label": "Operational Risk", "url": "/operation-risk-managment" },
+      { "label": "Insurance", "url": "/insurance" },
+      { "label": "Guide: 2027 Compliance Deadlines", "url": "/compliance-deadlines-2027" }
     ]
   },
   "/healthcare-3": {
@@ -440,13 +566,17 @@
         "Keep audit logs of who accessed patient records",
         "Sign business associate agreements with vendors handling ePHI",
         "Test backups and maintain an incident response plan"
+      ] },
+      { "h": "Is the HIPAA Security Rule changing?", "p": [
+        "The US Department of Health and Human Services proposed major changes in January 2025, including required encryption and multi-factor authentication. As of December 2026 the Federal Register shows no final rule, so the current Security Rule still applies. Preparing for the proposal is still sensible, because most of it reflects good security practice."
       ] }
     ],
     "related": [
       { "label": "Data Privacy", "url": "/data-privacy" },
       { "label": "Data Security", "url": "/security" },
       { "label": "Analytics", "url": "/analytics" },
-      { "label": "Cloud Adoption", "url": "/cloud-adoption" }
+      { "label": "Cloud Adoption", "url": "/cloud-adoption" },
+      { "label": "Guide: HIPAA Security Rule", "url": "/hipaa-security-rule-checklist" }
     ]
   },
   "/insurance": {
@@ -555,7 +685,9 @@
       { "label": "Financial Controls", "url": "/financial-control-management" },
       { "label": "Regulatory Compliance", "url": "/regulatory-compliance-management" },
       { "label": "Analytics", "url": "/analytics" },
-      { "label": "Banking", "url": "/banking" }
+      { "label": "Banking", "url": "/banking" },
+      { "label": "Insurance", "url": "/insurance" },
+      { "label": "Guide: 2027 Compliance Deadlines", "url": "/compliance-deadlines-2027" }
     ]
   },
   "/tellcumacation": {

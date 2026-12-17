@@ -58,7 +58,7 @@ a:hover {
   color: var(--primary-light);
 }
 
-img {
+img, .section-image video, .content-image video, .under-construction video {
   max-width: 100%;
   height: auto;
   display: block;
@@ -74,7 +74,7 @@ h1, h2, h3, h4, h5, h6 {
 h1 { font-size: 42px; }
 h2 { font-size: 36px; }
 h3 { font-size: 30px; }
-h4 { font-size: 24px; }
+h4, .h4 { font-size: 24px; }
 h5 { font-size: 20px; }
 h6 { font-size: 18px; }
 
@@ -359,6 +359,14 @@ p {
   padding: 60px 0;
 }
 
+.hero-tagline {
+  font-size: clamp(15px, 2vw, 20px);
+  font-weight: 600;
+  color: var(--primary-light);
+  margin-bottom: 12px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
 .hero-title {
   font-size: 48px;
   font-weight: 700;
@@ -418,7 +426,7 @@ p {
   margin-bottom: 20px;
 }
 
-.section-image img {
+.section-image img, .section-image video {
   border-radius: 8px;
   width: 100%;
   max-width: 550px;
@@ -574,7 +582,7 @@ p {
   left: 0;
 }
 
-.content-image img {
+.content-image img, .content-image video {
   border-radius: 10px;
   width: 100%;
   box-shadow: var(--shadow);
@@ -618,6 +626,7 @@ p {
   display: block;
 }
 
+.service-card h2,
 .service-card h3,
 .service-card h4 {
   font-size: 20px;
@@ -735,7 +744,7 @@ p {
   width: auto;
 }
 
-.partner-card h4 {
+.partner-card h3, .partner-card h4 {
   font-size: 18px;
   color: var(--white);
 }
@@ -981,6 +990,9 @@ textarea.form-control {
   margin-bottom: 20px;
 }
 
+.blog-post-content h2 { font-size: clamp(22px, 3vw, 28px); }
+.blog-post-content h3 { font-size: clamp(18px, 2.4vw, 22px); }
+
 .blog-post-content img {
   border-radius: 8px;
   margin: 30px 0;
@@ -1067,7 +1079,7 @@ textarea.form-control {
   padding: 100px 20px;
 }
 
-.under-construction img {
+.under-construction img, .under-construction video {
   max-width: 400px;
   margin: 30px auto;
 }
@@ -1501,7 +1513,7 @@ textarea.form-control {
     gap: 25px;
   }
   
-  .section-image img {
+  .section-image img, .section-image video {
     max-width: 100%;
     height: auto;
   }

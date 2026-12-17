@@ -18,6 +18,10 @@ const routes = [
   '/partners', '/ibm', '/cisco', '/red-hat', '/vm-ware', '/aws-2', '/google-2',
   '/contact-2', '/form', '/news-blog', '/client-login', '/landing-page',
   '/transformation-hub',
+  '/compliance-deadlines-2027',
+  '/grc-audit-preparation-checklist',
+  '/hipaa-security-rule-checklist',
+  '/ibm-i-7-4-end-of-support',
   '/regulations-for-2023',
   '/the-transformation-of-mainframes-ibm-z-today-and-the-future-with-red-hat-ansible',
   '/cloud-native-applications',
@@ -101,6 +105,20 @@ function validateHtmlRoute(routePath, res) {
   if (/wp-content\/uploads/i.test(res.body)) {
     issues.push('contains legacy /wp-content/uploads/ URL');
   }
+
+  // Verify local image/video/poster references exist on disk
+  const assetRefs = [
+    ...[...res.body.matchAll(/<(?:img|source)\b[^>]*\bsrc="(\/images\/[^"]+)"/g)].map(m => m[1]),
+    ...[...res.body.matchAll(/<video\b[^>]*\bposter="(\/images\/[^"]+)"/g)].map(m => m[1]),
+    ...[...res.body.matchAll(/url\('?(\/images\/[^')]+)'?\)/g)].map(m => m[1])
+  ];
+  const publicDir = path.join(__dirname, '..', 'public');
+  [...new Set(assetRefs)].forEach(ref => {
+    const cleanRef = ref.split('?')[0];
+    if (!fs.existsSync(path.join(publicDir, cleanRef))) {
+      issues.push(`missing asset on disk: ${cleanRef}`);
+    }
+  });
 
   const jsonLds = [...res.body.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
   if (jsonLds.length < 2) issues.push(`expected >=2 JSON-LD blocks, got ${jsonLds.length}`);

@@ -69,7 +69,7 @@ app.use((req, res, next) => {
   res.locals.currentPath = req.path;
   // Canonical live host on Netlify is https://datahubusa.com (www 301-redirects here)
   res.locals.siteUrl = (process.env.SITE_URL || 'https://datahubusa.com')
-    .replace('://www.datahubusa.com', '://datahubusa.com')
+    .replace('://www.', '://')
     .replace(/\/+$/, '');
   res.locals.gaTrackingId = process.env.GA_TRACKING_ID || '';
   next();

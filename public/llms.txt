@@ -1,4 +1,4 @@
-# DataHub
+# DataHub USA
 
 > DataHub (DataHub USA) is a Chicago-based systems integration firm with an office in London. It delivers governance, risk and compliance (GRC), data security, Zero Trust, analytics, cloud adoption, DevOps, AI/ML problem solving, IBM Power / IBM i modernization, and custom application development solutions.
 
@@ -40,6 +40,12 @@ London Office: 27 Old Gloucester Street, London, WC1N 3AX
 - [Retail](https://datahubusa.com/retail)
 - [Financial Services](https://datahubusa.com/financial-services)
 - [Telecommunications](https://datahubusa.com/tellcumacation)
+## Guides
+
+- [IBM i 7.4 End of Support: Options](https://datahubusa.com/ibm-i-7-4-end-of-support): support dates by release, which Power servers run which release, and four ways forward
+- [HIPAA Security Rule: Now and Proposed](https://datahubusa.com/hipaa-security-rule-checklist): current requirements, proposed changes and a checklist
+- [GRC Audit Checklist](https://datahubusa.com/grc-audit-preparation-checklist): eight steps to prepare
+- [Compliance Deadlines for 2027](https://datahubusa.com/compliance-deadlines-2027): California, SEC, HIPAA, CMMC and Illinois dates
 
 ## Company & Blog
 

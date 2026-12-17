@@ -19,7 +19,7 @@
   <% } %>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css?v=20261217">
   <noscript><style>.fade-in,.fade-in-left,.fade-in-right{opacity:1!important;transform:none!important}</style></noscript>
   <script src="https://cdn.lordicon.com/lordicon.js" defer></script>
@@ -30,6 +30,8 @@
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
+  <%# email_off stops Cloudflare from replacing email links with a broken /cdn-cgi/ address %>
+  <!--email_off-->
   <%- include('../partials/header') %>
   <main id="main-content">
     <%- body %>
@@ -37,7 +39,8 @@
   </main>
   <%- include('../partials/contact-cta') %>
   <%- include('../partials/footer') %>
+  <!--/email_off-->
   <script src="/js/main.js?v=20261217"></script>
-  <script src="/jim-widget.js?v=20261116" defer></script>
+  <script src="/jim-widget.js?v=20261217" defer></script>
 </body>
 </html>

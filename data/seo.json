@@ -33,13 +33,13 @@
     "title": "Governance, Risk & Compliance (GRC) Solutions | DataHub",
     "description": "GRC solutions that scale and deliver value on day one. DataHub helps you protect data and comply with regulations. Talk to a GRC expert today.",
     "canonical": "/riskgrc",
-    "lastmod": "2026-11-04"
+    "lastmod": "2026-12-17"
   },
   "/security": {
     "title": "Data Security & Zero Trust Solutions | DataHub",
     "description": "Protect your most valuable assets with DataHub's data security, zero trust and compliance services, tailored to your business. Get in touch.",
     "canonical": "/security",
-    "lastmod": "2026-11-04"
+    "lastmod": "2026-12-17"
   },
   "/analytics": {
     "title": "Data Analytics: Predictive & Prescriptive | DataHub",
@@ -51,7 +51,7 @@
     "title": "Cloud Adoption & Hybrid Cloud Migration | DataHub",
     "description": "Move workloads to hybrid and multi-cloud with expert guidance. DataHub plans, migrates and optimizes your cloud journey. Talk to a cloud expert.",
     "canonical": "/cloud-adoption",
-    "lastmod": "2026-11-04"
+    "lastmod": "2026-12-17"
   },
   "/data-management": {
     "title": "DevOps Consulting & Multi-Cloud Automation | DataHub",
@@ -75,13 +75,13 @@
     "title": "IBM i (AS/400) Support & Modernization | DataHub",
     "description": "Expert IBM i (AS/400) support, migration and modernization services from DataHub. Keep critical workloads running while you modernize.",
     "canonical": "/ibm-i-as400",
-    "lastmod": "2026-11-04"
+    "lastmod": "2026-12-17"
   },
   "/ibm-power": {
     "title": "IBM Power Systems Solutions & Services | DataHub",
     "description": "IBM Power Systems consulting, implementation and support from DataHub, an IBM partner. Get performance, reliability and a clear upgrade path.",
     "canonical": "/ibm-power",
-    "lastmod": "2026-11-04"
+    "lastmod": "2026-12-17"
   },
   "/hybrid-cloud-with-red-hat": {
     "title": "Hybrid Cloud with Red Hat OpenShift & Ansible | DataHub",
@@ -93,7 +93,7 @@
     "title": "GRC Consulting Services | DataHub",
     "description": "GRC consulting from DataHub: assess risk, design controls and build a compliance program that scales with your business. Talk to our team.",
     "canonical": "/grc-consulting",
-    "lastmod": "2026-11-04"
+    "lastmod": "2026-12-17"
   },
   "/operation-risk-managment": {
     "title": "Operational Risk Management Consulting | DataHub",
@@ -123,7 +123,7 @@
     "title": "Data Privacy Consulting & Compliance | DataHub",
     "description": "DataHub data privacy consulting helps you meet privacy regulations and industry rules while protecting customer trust. Talk to a privacy expert.",
     "canonical": "/data-privacy",
-    "lastmod": "2026-11-04"
+    "lastmod": "2026-12-17"
   },
   "/business-continuity-managment": {
     "title": "Business Continuity Management & Planning | DataHub",
@@ -147,7 +147,7 @@
     "title": "Healthcare IT Security & HIPAA Compliance | DataHub",
     "description": "Keep your healthcare IT stack healthy. DataHub brings HIPAA security, compliance and data expertise to healthcare organizations. Contact us.",
     "canonical": "/healthcare-3",
-    "lastmod": "2026-11-04"
+    "lastmod": "2026-12-17"
   },
   "/insurance": {
     "title": "IT Security & Data Solutions for Insurance | DataHub",
@@ -227,8 +227,32 @@
     "canonical": "/transformation-hub",
     "lastmod": "2026-12-17"
   },
+  "/compliance-deadlines-2027": {
+    "title": "Compliance Deadlines for 2027: US Guide | DataHub",
+    "description": "Key compliance dates for 2027: California automated decision rules, SEC Regulation S-P, HIPAA, CMMC and Illinois AI law. See what applies now.",
+    "canonical": "/compliance-deadlines-2027",
+    "lastmod": "2026-12-17"
+  },
+  "/grc-audit-preparation-checklist": {
+    "title": "GRC Audit Checklist: How to Prepare in 8 Steps | DataHub",
+    "description": "Prepare for a GRC audit in eight steps: confirm scope, assign owners, collect evidence, test samples and fix gaps before the auditor arrives.",
+    "canonical": "/grc-audit-preparation-checklist",
+    "lastmod": "2026-12-17"
+  },
+  "/hipaa-security-rule-checklist": {
+    "title": "HIPAA Security Rule Checklist: Now vs Proposed | DataHub",
+    "description": "What the HIPAA Security Rule requires today, what the proposed update would change, and a practical checklist to protect patient data.",
+    "canonical": "/hipaa-security-rule-checklist",
+    "lastmod": "2026-12-17"
+  },
+  "/ibm-i-7-4-end-of-support": {
+    "title": "IBM i 7.4 End of Support: Your Options | DataHub",
+    "description": "IBM i 7.4 standard support ended September 30, 2026. Compare upgrading to 7.5 or 7.6, a Service Extension, hosted Power and modernization.",
+    "canonical": "/ibm-i-7-4-end-of-support",
+    "lastmod": "2026-12-17"
+  },
   "/regulations-for-2023": {
-    "title": "Compliance Regulations for 2023: What Changed | DataHub",
+    "title": "2023 Compliance Outlook: SEC Fines and GRC | DataHub",
     "description": "Explore 2023 regulatory compliance changes, SEC enforcement trends, and DataHub's IBM OpenPages GRC framework for managing enterprise risk.",
     "canonical": "/regulations-for-2023",
     "lastmod": "2026-12-17"
